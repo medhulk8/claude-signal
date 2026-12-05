@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T03:54:19.601Z",
+  "generated_at": "2026-12-05T12:42:41.163Z",
   "item_count": 90,
   "items": [
     {
@@ -12,7 +12,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "264db30a",
@@ -23,7 +23,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "e1ca3ec1",
@@ -34,7 +34,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "37fcafa3",
@@ -45,7 +45,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "c097a2ee",
@@ -56,7 +56,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "6b6537f5",
@@ -67,7 +67,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "43334746",
@@ -78,7 +78,7 @@
       "type": "changelog",
       "published_at": "2026-12-04T00:00:00.000Z",
       "summary": "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
-      "fetched_at": "2026-12-05T03:54:20.272Z"
+      "fetched_at": "2026-12-05T12:42:41.842Z"
     },
     {
       "id": "388dd7ea",
@@ -89,7 +89,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "7f3e54e4",
@@ -100,7 +100,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "79e66a4b",
@@ -111,7 +111,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "34d8d62b",
@@ -122,7 +122,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "637c498a",
@@ -133,7 +133,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "c68df57f",
@@ -144,7 +144,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "f647975c",
@@ -155,7 +155,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "124276bb",
@@ -166,7 +166,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "fdd091ab",
@@ -177,7 +177,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "73a13f4f",
@@ -188,7 +188,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "f7ac9008",
@@ -199,7 +199,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "7971d83f",
@@ -210,7 +210,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "c0d1c596",
@@ -221,7 +221,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "cc873daf",
@@ -232,7 +232,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "ae4aad8d",
@@ -243,7 +243,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "fdc95d8b",
@@ -254,7 +254,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "dfc3068a",
@@ -265,7 +265,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "4bf9d708",
@@ -276,7 +276,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "0da6a538",
@@ -287,7 +287,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "74ca8df4",
@@ -298,7 +298,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "2262b70e",
@@ -309,7 +309,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "7ca272af",
@@ -320,7 +320,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "6f5d1caa",
@@ -331,7 +331,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "e63372b1",
@@ -342,7 +342,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "65e605ea",
@@ -353,7 +353,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "c9918c91",
@@ -364,7 +364,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "330380b2",
@@ -375,7 +375,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "ec1ffa97",
@@ -386,7 +386,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "fe962923",
@@ -397,7 +397,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "11150ef8",
@@ -408,7 +408,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "23754b73",
@@ -419,7 +419,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "dba226cc",
@@ -430,7 +430,7 @@
       "type": "release",
       "published_at": "2026-12-03T00:17:36Z",
       "summary": "v2.1.335",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "ab4c1d4a",
@@ -441,7 +441,7 @@
       "type": "changelog",
       "published_at": "2026-12-03T00:00:00.000Z",
       "summary": "We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity…",
-      "fetched_at": "2026-12-05T03:54:20.272Z"
+      "fetched_at": "2026-12-05T12:42:41.842Z"
     },
     {
       "id": "58067256",
@@ -452,7 +452,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "f6116170",
@@ -463,7 +463,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "489d1d2e",
@@ -474,7 +474,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "b4341a94",
@@ -485,7 +485,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "57eaf1ec",
@@ -496,7 +496,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "a893bc7b",
@@ -507,7 +507,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "0fae4628",
@@ -518,7 +518,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "17c9077e",
@@ -529,7 +529,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "dddae594",
@@ -540,7 +540,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "cdd16fa1",
@@ -551,7 +551,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "91ba8dac",
@@ -562,7 +562,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "76f197c0",
@@ -573,7 +573,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "0bc75d30",
@@ -584,7 +584,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "03de18ff",
@@ -595,7 +595,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "c2efdc7c",
@@ -606,7 +606,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "74a63285",
@@ -617,7 +617,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "296931f9",
@@ -628,7 +628,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "3ff951d4",
@@ -639,7 +639,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "994bf356",
@@ -650,7 +650,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "9f7d4341",
@@ -661,7 +661,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "93738e56",
@@ -672,7 +672,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "faff670f",
@@ -683,7 +683,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "9d4b874b",
@@ -694,7 +694,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "a39c536e",
@@ -705,7 +705,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "3d7b449d",
@@ -716,7 +716,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "98c66d39",
@@ -727,7 +727,7 @@
       "type": "release",
       "published_at": "2026-12-01T22:12:28Z",
       "summary": "v2.1.334",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "91c0b35f",
@@ -738,7 +738,7 @@
       "type": "changelog",
       "published_at": "2026-12-01T00:00:00.000Z",
       "summary": "We’ve launched Claude Managed Agents in beta on Amazon Bedrock. AWS operates it and bills your usage, and AWS IAM controls access. See Claude Managed Agents for Amazon Bedrock.",
-      "fetched_at": "2026-12-05T03:54:20.272Z"
+      "fetched_at": "2026-12-05T12:42:41.842Z"
     },
     {
       "id": "b1e33889",
@@ -749,7 +749,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "1aad4079",
@@ -760,7 +760,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "6310bbeb",
@@ -771,7 +771,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "6a0edba1",
@@ -782,7 +782,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "d6db0eb6",
@@ -793,7 +793,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "6bd9b804",
@@ -804,7 +804,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "b7660a85",
@@ -815,7 +815,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "e2344bd9",
@@ -826,7 +826,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "ee89dec3",
@@ -837,7 +837,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "3b85ef8b",
@@ -848,7 +848,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "f70f3f8a",
@@ -859,7 +859,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "7361e559",
@@ -870,7 +870,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "b1105010",
@@ -881,7 +881,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "b0165617",
@@ -892,7 +892,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "2546e8ad",
@@ -903,7 +903,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "30f5f8a9",
@@ -914,7 +914,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "b6e8895e",
@@ -925,7 +925,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "818d98f3",
@@ -936,7 +936,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "dc476991",
@@ -947,7 +947,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "1b2cab04",
@@ -958,7 +958,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "a3f4f12e",
@@ -969,7 +969,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "cb0ad543",
@@ -980,7 +980,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     },
     {
       "id": "f37e5c2d",
@@ -991,7 +991,7 @@
       "type": "release",
       "published_at": "2026-11-30T22:30:49Z",
       "summary": "v2.1.333",
-      "fetched_at": "2026-12-05T03:54:19.827Z"
+      "fetched_at": "2026-12-05T12:42:41.399Z"
     }
   ]
 }
