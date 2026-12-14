@@ -1,8 +1,217 @@
 {
   "version": 1,
-  "generated_at": "2026-12-14T05:56:25.856Z",
+  "generated_at": "2026-12-14T23:52:36.778Z",
   "item_count": 90,
   "items": [
+    {
+      "id": "a6d78c43",
+      "title": "Added /eval-builder (beta on paid Claude plans) to test /code-review on your past pull requests and see if a REVIEW.md change helps",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "35d2e31c",
+      "title": "Added a prompt to allow an action that auto mode blocked, shown when Claude stops without it. For a command in the terminal, press ctrl+x y to always…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "9bb01177",
+      "title": "Added a prompt in VS Code and background sessions before a conversation continues on a different account or organization than it started on (rolling…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "35b1c824",
+      "title": "Added a check on macOS, Linux and WSL that refuses to rm your home folder, the whole disk or a top-level system folder, even in a script; not on…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "9043d2ef",
+      "title": "Added /desktop and claude --desktop for people signed in with an API key or a Console account; /desktop asks before it copies your session to Claude…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "8b611622",
+      "title": "Added company sign-in through device management: set inferenceIdpOidc and ANTHROPIC_BASE_URL in managed settings, and people sign in through your…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "47bb746c",
+      "title": "Added skills from MCP servers (beta) on Bedrock, Vertex, Foundry and other clouds, though not in claude -p, if an admin sets disableDirectMcpSkills…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "a7412e3f",
+      "title": "Added MCP tasks (long-running tool calls) in forks, in subagents in VS Code and Claude Desktop, and in both apps on Bedrock, Vertex and Foundry;…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "04aaf702",
+      "title": "Added a warning in the last 7 days before an Enterprise Admin Console sign-in expires: at startup, on stderr in claude -p, and as a date in claude…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "4b1537b7",
+      "title": "Added retries to OpenTelemetry exports over HTTP when the collector can't be reached, and support for IPv6 addresses and user:password@ in endpoints",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "b0d9ae0a",
+      "title": "Added search to Claude's Artifact tool, so that it can find your artifacts by title",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "b02e39bb",
+      "title": "Added a warning when removing a plugin marketplace or running claude plugin prune can't delete a plugin's saved options or secrets",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "b3ceeaf4",
+      "title": "Added a warning to /logout and claude auth logout that names the MCP server logins that could not be revoked",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "b5718a3c",
+      "title": "[VSCode] Added a \"Show older messages\" button that brings back earlier messages in reopened compacted sessions and in very long ones",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "6a8e5113",
+      "title": "[VSCode] Added the claudeCode.transcriptWidth setting (narrow, medium or wide) for the new look, which now uses more of a wide tab by default",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "bbd6107d",
+      "title": "[VSCode] Added to the new look: a Delete button in a chat's session history (#91945), and the minutes left on the prompt cache (#115157)",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "0dacb8a1",
+      "title": "[Claude Code on the web] Added an Owner setting on Team and Enterprise plans that turns off personal cloud environments, so members can start new…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "d1e14df1",
+      "title": "[Claude Code on the web] Added a \"Download all\" button for when Claude sends you several files at once in a cloud session",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-14T19:55:28Z",
+      "summary": "v2.1.347",
+      "fetched_at": "2026-12-14T23:52:37.221Z"
+    },
+    {
+      "id": "ebbfefdb",
+      "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01…",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-14-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has…",
+      "fetched_at": "2026-12-14T23:52:37.784Z"
+    },
     {
       "id": "62729382",
       "title": "Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project",
@@ -12,7 +221,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "84300814",
@@ -23,7 +232,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "28688cfd",
@@ -34,7 +243,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "6fa700b3",
@@ -45,7 +254,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "6d93792f",
@@ -56,7 +265,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "1775f013",
@@ -67,7 +276,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "93c0ae9f",
@@ -78,7 +287,7 @@
       "type": "changelog",
       "published_at": "2026-12-11T00:00:00.000Z",
       "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "1139b571",
@@ -89,7 +298,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "f5079194",
@@ -100,7 +309,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "7fa7ee0f",
@@ -111,7 +320,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "bdf77a0c",
@@ -122,7 +331,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "00efb117",
@@ -133,7 +342,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "2ee4fa93",
@@ -144,7 +353,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "99adb25a",
@@ -155,7 +364,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "23993407",
@@ -166,7 +375,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "890d7171",
@@ -177,7 +386,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "5fe6c982",
@@ -188,7 +397,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "7721b832",
@@ -199,7 +408,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "cbab9bd0",
@@ -210,7 +419,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "a2884275",
@@ -221,7 +430,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "e0e9ca30",
@@ -232,7 +441,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "b6e401dc",
@@ -243,7 +452,7 @@
       "type": "changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "6604300b",
@@ -254,7 +463,7 @@
       "type": "changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "2e53ce87",
@@ -265,7 +474,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "06b80c6f",
@@ -276,7 +485,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "e3ebc99a",
@@ -287,7 +496,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "74c6e84b",
@@ -298,7 +507,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "eb9f05a4",
@@ -309,7 +518,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "be5ddb5e",
@@ -320,7 +529,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "a0ae9b30",
@@ -331,7 +540,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "38643183",
@@ -342,7 +551,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "7c006078",
@@ -353,7 +562,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "58d8e79c",
@@ -364,7 +573,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "8de19ced",
@@ -375,7 +584,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "280aa243",
@@ -386,7 +595,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "c16a405d",
@@ -397,7 +606,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "46467181",
@@ -408,7 +617,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "e7404c90",
@@ -419,7 +628,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "023bcd8c",
@@ -430,7 +639,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "a851ba8b",
@@ -441,7 +650,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "e0d8bbf9",
@@ -452,7 +661,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "6e0d4cf3",
@@ -463,7 +672,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "bc3bac47",
@@ -474,7 +683,7 @@
       "type": "changelog",
       "published_at": "2026-12-08T00:00:00.000Z",
       "summary": "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "9d475735",
@@ -485,7 +694,7 @@
       "type": "changelog",
       "published_at": "2026-12-08T00:00:00.000Z",
       "summary": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "47ad9f59",
@@ -496,7 +705,7 @@
       "type": "changelog",
       "published_at": "2026-12-08T00:00:00.000Z",
       "summary": "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret…",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "877abcfb",
@@ -507,7 +716,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "72ef3803",
@@ -518,7 +727,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "c723c75d",
@@ -529,7 +738,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "73c41d44",
@@ -540,7 +749,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "3341a0cc",
@@ -551,7 +760,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "e657d160",
@@ -562,7 +771,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "35ab7dbd",
@@ -573,7 +782,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "d8254bea",
@@ -584,7 +793,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "da0efdba",
@@ -595,7 +804,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "32d51aeb",
@@ -606,7 +815,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "c2b4a72e",
@@ -617,7 +826,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "469b7d38",
@@ -628,7 +837,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "0236a617",
@@ -639,7 +848,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "c25e68b6",
@@ -650,7 +859,7 @@
       "type": "release",
       "published_at": "2026-12-07T21:23:46Z",
       "summary": "v2.1.339",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "b228fa41",
@@ -661,7 +870,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "264db30a",
@@ -672,7 +881,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "e1ca3ec1",
@@ -683,7 +892,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "37fcafa3",
@@ -694,7 +903,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "c097a2ee",
@@ -705,7 +914,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "6b6537f5",
@@ -716,7 +925,7 @@
       "type": "release",
       "published_at": "2026-12-04T19:25:32Z",
       "summary": "v2.1.337",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "43334746",
@@ -727,7 +936,7 @@
       "type": "changelog",
       "published_at": "2026-12-04T00:00:00.000Z",
       "summary": "File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
-      "fetched_at": "2026-12-14T05:56:27.008Z"
+      "fetched_at": "2026-12-14T23:52:37.784Z"
     },
     {
       "id": "388dd7ea",
@@ -738,7 +947,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "7f3e54e4",
@@ -749,7 +958,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "79e66a4b",
@@ -760,7 +969,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "34d8d62b",
@@ -771,7 +980,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     },
     {
       "id": "637c498a",
@@ -782,216 +991,7 @@
       "type": "release",
       "published_at": "2026-12-03T20:16:11Z",
       "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "c68df57f",
-      "title": "Added search to the command lists in /help, and changed search fields to one line instead of a box",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "f647975c",
-      "title": "Added clickable file names and labelled links in Claude Code Desktop's terminal (macOS and Linux)",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "124276bb",
-      "title": "Added for mods: $.process.open to hold a long-lived child process, and view.isScrolledBack to tell when the fullscreen transcript is scrolled away…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "fdd091ab",
-      "title": "Added a claude plugin validate warning for a plugin with files in its bin/ folder, which claude.ai refuses; --strict now fails on such a plugin",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "73a13f4f",
-      "title": "Added a line that says when automatic compaction gives up",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "f7ac9008",
-      "title": "Added the time you last opened each artifact to the Artifact tool's list, so Claude can find what you opened recently",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "7971d83f",
-      "title": "Added CLAUDE_CODE_RETRY_WATCHDOG_MAX_SUBAGENT_MODEL_LIMIT_WAIT_MS so unattended retry mode can end a subagent's wait at some usage limits instead of…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "c0d1c596",
-      "title": "Added BASH_DEFAULT_BACKGROUND_TIMEOUT_MS to lengthen the default time limit of background shell commands in Agent SDK and cloud sessions, leaving…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "cc873daf",
-      "title": "Added the allowedAdminConsoleOrgUUIDs managed setting: it applies an Enterprise Admin Console organization's settings after sign-in and, unlike…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "ae4aad8d",
-      "title": "[VSCode] Added a \"Try again\" button to the sign-in screen's error box, which checks again whether Claude Code starts and who is signed in",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "fdc95d8b",
-      "title": "[VSCode] Added a \"Request\" control to MCP tool rows in the new look that shows what Claude asked the server",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "dfc3068a",
-      "title": "[VSCode] Added an \"Open in editor\" button to the image preview in the new look, to see a screenshot at full size in an editor tab",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "4bf9d708",
-      "title": "[VSCode] Added a \"Sign in again\" link to the error shown after your organization's sign-in has ended",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T20:16:11Z",
-      "summary": "v2.1.336",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "0da6a538",
-      "title": "Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "74ca8df4",
-      "title": "Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "2262b70e",
-      "title": "Added click to view: in fullscreen outside VS Code, in a git repository and a window 110 columns or wider, click a file path in a reply or tool row…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "7ca272af",
-      "title": "Added support for cloud sessions loading the plugins and mods in a repository's .claude/skills; a hook that reaches out of its plugin's folder with…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "6f5d1caa",
-      "title": "Added a way to finish signing in to your organization's gateway through its identity provider from /login, over SSH or on Linux with no display",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
-    },
-    {
-      "id": "e63372b1",
-      "title": "Added /claude-api harness-audit to find agent harness code written for older models (loop limits, sub-agents, context management, injected reminders,…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-03T00:17:36Z",
-      "summary": "v2.1.335",
-      "fetched_at": "2026-12-14T05:56:26.482Z"
+      "fetched_at": "2026-12-14T23:52:37.221Z"
     }
   ]
 }
