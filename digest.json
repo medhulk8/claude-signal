@@ -1,8 +1,118 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T08:10:49.687Z",
+  "generated_at": "2026-12-16T19:11:04.251Z",
   "item_count": 90,
   "items": [
+    {
+      "id": "3771776b",
+      "title": "Added subscribing to events from MCP servers (opt-in beta on Pro, Max and Ultra). See https://code.claude.com/docs/en/mcp, and share feedback at…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "8574ae81",
+      "title": "Added Claude Platform, a built-in plugin that searches the Claude API docs as you build, on Pro, Max and Ultra in interactive terminal sessions; turn…",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "e7cf7053",
+      "title": "Added a sign-in prompt when an MCP server or a claude.ai connector asks for authentication during a tool call",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "0918331c",
+      "title": "Added CLAUDE_CODE_WEB_SEARCH_MODEL to choose the model that runs web searches and summarizes the results",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "e28a3a11",
+      "title": "[VSCode] Added a full option to the claudeCode.transcriptWidth setting, which lets the chat fill the panel in the new look",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "c69f5592",
+      "title": "[VSCode] Added a one-time notice when ~/.claude/CLAUDE.md no longer loads because CLAUDE_CONFIG_DIR is set",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.349",
+      "source": "github_releases",
+      "source_label": "Claude Code",
+      "type": "release",
+      "published_at": "2026-12-16T18:15:07Z",
+      "summary": "v2.1.349",
+      "fetched_at": "2026-12-16T19:11:04.678Z"
+    },
+    {
+      "id": "b4027a10",
+      "title": "OpenTelemetry export is out of beta, and the telemetry destinations API no…",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.",
+      "fetched_at": "2026-12-16T19:11:05.289Z"
+    },
+    {
+      "id": "2e5df740",
+      "title": "In the Compliance API Activity Feed, platform_telemetry_destination_created and…",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "summary": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination…",
+      "fetched_at": "2026-12-16T19:11:05.289Z"
+    },
+    {
+      "id": "74be86c8",
+      "title": "We’ve launched support for signing in with Claude in beta",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "summary": "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
+      "fetched_at": "2026-12-16T19:11:05.289Z"
+    },
+    {
+      "id": "fb82efe5",
+      "title": "You can now create an app for signing in with Claude in the Claude Console…",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "summary": "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your…",
+      "fetched_at": "2026-12-16T19:11:05.289Z"
+    },
     {
       "id": "e0ad2e8e",
       "title": "API tracing now covers the advisor tool’s calls to its model",
@@ -12,7 +122,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "85f3ac2b",
@@ -23,7 +133,18 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
+    },
+    {
+      "id": "64c73a4a",
+      "title": "We’ve launched the Rust SDK in public beta",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-16-2026",
+      "source": "anthropic_changelog",
+      "source_label": "Anthropic Changelog",
+      "type": "changelog",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "summary": "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To…",
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "7c31f84c",
@@ -34,7 +155,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "a79036bc",
@@ -45,7 +166,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "c686c7b8",
@@ -56,7 +177,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "4fdda202",
@@ -67,7 +188,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "03930796",
@@ -78,7 +199,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "295328a0",
@@ -89,7 +210,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "e8827b47",
@@ -100,7 +221,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "12756f21",
@@ -111,7 +232,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "f6800447",
@@ -122,7 +243,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "69e5d2fd",
@@ -133,7 +254,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "d6ea8e74",
@@ -144,7 +265,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span. A destination set to Full content also receives these…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "3310321e",
@@ -155,7 +276,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call. Each one has an MCP client span on the Messages API and…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "5231aebb",
@@ -166,7 +287,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan. Comparing one with a string gives no…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "a6d78c43",
@@ -177,7 +298,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "35d2e31c",
@@ -188,7 +309,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "9bb01177",
@@ -199,7 +320,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "35b1c824",
@@ -210,7 +331,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "9043d2ef",
@@ -221,7 +342,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "8b611622",
@@ -232,7 +353,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "47bb746c",
@@ -243,7 +364,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "a7412e3f",
@@ -254,7 +375,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "04aaf702",
@@ -265,7 +386,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "4b1537b7",
@@ -276,7 +397,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "b0d9ae0a",
@@ -287,7 +408,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "b02e39bb",
@@ -298,7 +419,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "b3ceeaf4",
@@ -309,7 +430,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "b5718a3c",
@@ -320,7 +441,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "6a8e5113",
@@ -331,7 +452,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "bbd6107d",
@@ -342,7 +463,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "0dacb8a1",
@@ -353,7 +474,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "d1e14df1",
@@ -364,7 +485,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "ebbfefdb",
@@ -375,7 +496,7 @@
       "type": "changelog",
       "published_at": "2026-12-14T00:00:00.000Z",
       "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "62729382",
@@ -386,7 +507,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "84300814",
@@ -397,7 +518,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "28688cfd",
@@ -408,7 +529,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "6fa700b3",
@@ -419,7 +540,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "6d93792f",
@@ -430,7 +551,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "1775f013",
@@ -441,7 +562,7 @@
       "type": "release",
       "published_at": "2026-12-11T19:54:56Z",
       "summary": "v2.1.346",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "93c0ae9f",
@@ -452,7 +573,7 @@
       "type": "changelog",
       "published_at": "2026-12-11T00:00:00.000Z",
       "summary": "The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "1139b571",
@@ -463,7 +584,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "f5079194",
@@ -474,7 +595,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "7fa7ee0f",
@@ -485,7 +606,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "bdf77a0c",
@@ -496,7 +617,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "00efb117",
@@ -507,7 +628,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "2ee4fa93",
@@ -518,7 +639,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "99adb25a",
@@ -529,7 +650,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "23993407",
@@ -540,7 +661,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "890d7171",
@@ -551,7 +672,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "5fe6c982",
@@ -562,7 +683,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "7721b832",
@@ -573,7 +694,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "cbab9bd0",
@@ -584,7 +705,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "a2884275",
@@ -595,7 +716,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "e0e9ca30",
@@ -606,7 +727,7 @@
       "type": "release",
       "published_at": "2026-12-10T22:04:55Z",
       "summary": "v2.1.345",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "b6e401dc",
@@ -617,7 +738,7 @@
       "type": "changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "summary": "You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "6604300b",
@@ -628,7 +749,7 @@
       "type": "changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "summary": "The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "764f632f",
@@ -639,7 +760,7 @@
       "type": "changelog",
       "published_at": "2026-12-10T00:00:00.000Z",
       "summary": "You can now break down usage and cost by claude.ai project and project tag in the Usage and Cost Analytics API. This is in beta for Claude Enterprise organizations with access to project tags. See…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "2e53ce87",
@@ -650,7 +771,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "06b80c6f",
@@ -661,7 +782,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "e3ebc99a",
@@ -672,7 +793,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "74c6e84b",
@@ -683,7 +804,7 @@
       "type": "release",
       "published_at": "2026-12-09T20:25:55Z",
       "summary": "v2.1.341",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "eb9f05a4",
@@ -694,7 +815,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "be5ddb5e",
@@ -705,7 +826,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "a0ae9b30",
@@ -716,7 +837,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "38643183",
@@ -727,7 +848,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "7c006078",
@@ -738,7 +859,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "58d8e79c",
@@ -749,7 +870,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "8de19ced",
@@ -760,7 +881,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "280aa243",
@@ -771,7 +892,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "c16a405d",
@@ -782,7 +903,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "46467181",
@@ -793,7 +914,7 @@
       "type": "changelog",
       "published_at": "2026-12-09T00:00:00.000Z",
       "summary": "We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "e7404c90",
@@ -804,7 +925,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "023bcd8c",
@@ -815,7 +936,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "a851ba8b",
@@ -826,7 +947,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "e0d8bbf9",
@@ -837,7 +958,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "6e0d4cf3",
@@ -848,7 +969,7 @@
       "type": "release",
       "published_at": "2026-12-08T22:05:51Z",
       "summary": "v2.1.340",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:04.678Z"
     },
     {
       "id": "bc3bac47",
@@ -859,7 +980,7 @@
       "type": "changelog",
       "published_at": "2026-12-08T00:00:00.000Z",
       "summary": "Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     },
     {
       "id": "9d475735",
@@ -870,128 +991,7 @@
       "type": "changelog",
       "published_at": "2026-12-08T00:00:00.000Z",
       "summary": "Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
-    },
-    {
-      "id": "47ad9f59",
-      "title": "We’ve launched workload authorization grants in beta for Claude Managed Agents…",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#december-8-2026",
-      "source": "anthropic_changelog",
-      "source_label": "Anthropic Changelog",
-      "type": "changelog",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "summary": "We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret…",
-      "fetched_at": "2026-12-16T08:10:50.272Z"
-    },
-    {
-      "id": "877abcfb",
-      "title": "Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "72ef3803",
-      "title": "Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit,…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "c723c75d",
-      "title": "Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "73c41d44",
-      "title": "Added Remote Control, /background and /fork to Code Mode",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "3341a0cc",
-      "title": "Added View live output to running commands in Remote Control sessions",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "e657d160",
-      "title": "Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "35ab7dbd",
-      "title": "Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to…",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "d8254bea",
-      "title": "[VSCode] Added suggested tasks in the new look: Claude can suggest a follow-up, and one click starts it in a new session",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "da0efdba",
-      "title": "[VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
-    },
-    {
-      "id": "32d51aeb",
-      "title": "[VSCode] Added a way for Claude to rename its session in the new look, when you ask or when the topic has clearly changed",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
-      "source": "github_releases",
-      "source_label": "Claude Code",
-      "type": "release",
-      "published_at": "2026-12-07T21:23:46Z",
-      "summary": "v2.1.339",
-      "fetched_at": "2026-12-16T08:10:49.795Z"
+      "fetched_at": "2026-12-16T19:11:05.289Z"
     }
   ]
 }
