@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T04:28:47.518Z",
+  "generated_at": "2026-12-22T12:11:48.946Z",
   "item_count": 90,
   "items": [
     {
@@ -12,7 +12,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "86825fc9",
@@ -23,7 +23,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "2a056286",
@@ -34,7 +34,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "e6069817",
@@ -45,7 +45,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "45ff0d33",
@@ -56,7 +56,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "0d7e1d33",
@@ -67,7 +67,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "254abf4c",
@@ -78,7 +78,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "f226942b",
@@ -89,7 +89,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "7407a776",
@@ -100,7 +100,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "82a99b64",
@@ -111,7 +111,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "4e9b025d",
@@ -122,7 +122,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "2a91a6a0",
@@ -133,7 +133,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "18b7fe22",
@@ -144,7 +144,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "ce80c642",
@@ -155,7 +155,7 @@
       "type": "release",
       "published_at": "2026-12-21T19:35:06Z",
       "summary": "v2.1.354",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "85d77248",
@@ -166,7 +166,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "a61f9543",
@@ -177,7 +177,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "f4288aad",
@@ -188,7 +188,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "718004f2",
@@ -199,7 +199,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "ddf4aac3",
@@ -210,7 +210,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "b4ef42ec",
@@ -221,7 +221,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model,…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "2e18cec5",
@@ -232,7 +232,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "On models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output never matched your…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "11ee3b95",
@@ -243,7 +243,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "c6af70dd",
@@ -254,7 +254,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\".",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "621b9a99",
@@ -265,7 +265,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\" on a Messages API request. Google Cloud…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "7e7738e2",
@@ -276,7 +276,7 @@
       "type": "changelog",
       "published_at": "2026-12-21T00:00:00.000Z",
       "summary": "We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary,…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "0998c5f4",
@@ -287,7 +287,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "d6b4a607",
@@ -298,7 +298,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "f916be03",
@@ -309,7 +309,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "f8a1ab8a",
@@ -320,7 +320,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "7d140e48",
@@ -331,7 +331,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "ed7c25dd",
@@ -342,7 +342,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "a9c10e5a",
@@ -353,7 +353,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "0972c497",
@@ -364,7 +364,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "d054ffaa",
@@ -375,7 +375,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "3cdac8c6",
@@ -386,7 +386,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "87f5eabf",
@@ -397,7 +397,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "6b6aebf0",
@@ -408,7 +408,7 @@
       "type": "release",
       "published_at": "2026-12-18T20:34:55Z",
       "summary": "v2.1.353",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "6e65305e",
@@ -419,7 +419,7 @@
       "type": "changelog",
       "published_at": "2026-12-18T00:00:00.000Z",
       "summary": "We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "350c9097",
@@ -430,7 +430,7 @@
       "type": "changelog",
       "published_at": "2026-12-18T00:00:00.000Z",
       "summary": "The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "9c2ee444",
@@ -441,7 +441,7 @@
       "type": "changelog",
       "published_at": "2026-12-18T00:00:00.000Z",
       "summary": "Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "80e447e5",
@@ -452,7 +452,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "30bce6ae",
@@ -463,7 +463,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "df9d316b",
@@ -474,7 +474,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "b4bead95",
@@ -485,7 +485,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "ab64fc2e",
@@ -496,7 +496,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "ecf73941",
@@ -507,7 +507,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "bc3ab16c",
@@ -518,7 +518,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "0e4dd720",
@@ -529,7 +529,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "214c34e8",
@@ -540,7 +540,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "0e25b347",
@@ -551,7 +551,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "031aa0ae",
@@ -562,7 +562,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "e59fb684",
@@ -573,7 +573,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "8678d148",
@@ -584,7 +584,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "4e17ee02",
@@ -595,7 +595,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "10f264be",
@@ -606,7 +606,7 @@
       "type": "release",
       "published_at": "2026-12-17T18:35:15Z",
       "summary": "v2.1.352",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "ff0ee157",
@@ -617,7 +617,7 @@
       "type": "changelog",
       "published_at": "2026-12-17T00:00:00.000Z",
       "summary": "Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "3771776b",
@@ -628,7 +628,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "8574ae81",
@@ -639,7 +639,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "e7cf7053",
@@ -650,7 +650,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "0918331c",
@@ -661,7 +661,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "e28a3a11",
@@ -672,7 +672,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "c69f5592",
@@ -683,7 +683,7 @@
       "type": "release",
       "published_at": "2026-12-16T18:15:07Z",
       "summary": "v2.1.349",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "b4027a10",
@@ -694,7 +694,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "2e5df740",
@@ -705,7 +705,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "74be86c8",
@@ -716,7 +716,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "fb82efe5",
@@ -727,7 +727,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "e0ad2e8e",
@@ -738,7 +738,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "85f3ac2b",
@@ -749,7 +749,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "64c73a4a",
@@ -760,7 +760,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "04a9a164",
@@ -771,7 +771,7 @@
       "type": "changelog",
       "published_at": "2026-12-16T00:00:00.000Z",
       "summary": "The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "7c31f84c",
@@ -782,7 +782,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "a79036bc",
@@ -793,7 +793,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "c686c7b8",
@@ -804,7 +804,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "4fdda202",
@@ -815,7 +815,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "03930796",
@@ -826,7 +826,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "295328a0",
@@ -837,7 +837,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "e8827b47",
@@ -848,7 +848,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "12756f21",
@@ -859,7 +859,7 @@
       "type": "release",
       "published_at": "2026-12-15T20:07:02Z",
       "summary": "v2.1.348",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "f6800447",
@@ -870,7 +870,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "The Claude API has started to reject more calls from Claude Managed Agents cloud sandboxes with limited network access, such as calls with another organization’s API key or token. The errors reach…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "69e5d2fd",
@@ -881,7 +881,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing is now available on Claude Models on Google Cloud (Anthropic managed). With the roles/claude.admin role, add an OpenTelemetry destination in the Claude Console or with the Admin API, and…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "d6ea8e74",
@@ -892,7 +892,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing now covers requests to the OpenAI-compatible endpoint, POST /v1/chat/completions, with an anthropic.chat.completions.create span. A destination set to Full content also receives these…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "3310321e",
@@ -903,7 +903,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "API tracing now covers the requests and notifications that the API sends to your MCP servers, such as initialize, tools/list, and tools/call. Each one has an MCP client span on the Messages API and…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "5231aebb",
@@ -914,7 +914,7 @@
       "type": "changelog",
       "published_at": "2026-12-15T00:00:00.000Z",
       "summary": "The latest Terraform provider release includes breaking changes: some arguments and attributes are now objects. Setting one as a string stops terraform plan. Comparing one with a string gives no…",
-      "fetched_at": "2026-12-22T04:28:48.476Z"
+      "fetched_at": "2026-12-22T12:11:49.516Z"
     },
     {
       "id": "a6d78c43",
@@ -925,7 +925,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "35d2e31c",
@@ -936,7 +936,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "9bb01177",
@@ -947,7 +947,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "35b1c824",
@@ -958,7 +958,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "9043d2ef",
@@ -969,7 +969,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "8b611622",
@@ -980,7 +980,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     },
     {
       "id": "47bb746c",
@@ -991,7 +991,7 @@
       "type": "release",
       "published_at": "2026-12-14T19:55:28Z",
       "summary": "v2.1.347",
-      "fetched_at": "2026-12-22T04:28:47.927Z"
+      "fetched_at": "2026-12-22T12:11:49.064Z"
     }
   ]
 }
